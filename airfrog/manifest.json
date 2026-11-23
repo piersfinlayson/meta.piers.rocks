@@ -1,0 +1,10 @@
+{
+  "type": "airfrog",
+  "version": 1,
+  "ui_manifest": "https://images.airfrog.org/ui/manifest.json",
+  "firmware_manifest": "https://images.airfrog.org/firmware/manifest.json",
+  "support_firmware_manifest": "https://images.airfrog.org/support-firmware/manifest.json",
+  "cli_manifest": "https://images.airfrog.org/cli/manifest.json",
+  "extensions_manifest": "https://extensions.airfrog.org/manifest.json",
+  "js_library": "https://images.airfrog.org/js/"
+}
